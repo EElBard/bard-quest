@@ -2,6 +2,40 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ethan",
+      "has": [
+        { "type": "host", "value": "bard.quest" }
+      ],
+      "destination": "https://ethan.bard.quest/",
+      "permanent": true
+    },
+    {
+      "source": "/holly",
+      "has": [
+        { "type": "host", "value": "bard.quest" }
+      ],
+      "destination": "https://holly.bard.quest/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        { "type": "host", "value": "ethan.bard.quest" }
+      ],
+      "destination": "/ethan"
+    },
+    {
+      "source": "/",
+      "has": [
+        { "type": "host", "value": "holly.bard.quest" }
+      ],
+      "destination": "/holly"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

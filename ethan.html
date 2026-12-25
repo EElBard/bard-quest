@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+
+  <title>Ethan El Bard — Product Manager &amp; Side Quests | ethan.bard.quest</title>
+  <meta name="description" content="Ethan El Bard — Product Manager based in Las Vegas, Nevada. Main gig: product management. After hours: tabletop RPG companions, strength tracking tools, and neighborhood websites.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ethan.bard.quest/">
+
+  <meta property="og:title" content="Ethan El Bard — Product Manager &amp; Side Quests">
+  <meta property="og:description" content="Product Manager in Las Vegas by day; Cosmere RPG tools, CobaltLift, BlendRSS, and neighborhood web builds on the side.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ethan.bard.quest/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="https://bard.quest" aria-label="bard.quest home">
+        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="30" height="30">
+        <span>bard.quest</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <a href="https://bard.quest">Home</a>
+          <a href="https://ethan.bard.quest" aria-current="page">Ethan</a>
+          <a href="https://holly.bard.quest">Holly</a>
+          <a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">
+            2027 Wedding<span class="nav-external-arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" title="Toggle color theme">
+          <span class="theme-option--to-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span class="sr-only">Switch to dark study theme</span>
+          </span>
+          <span class="theme-option--to-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only">Switch to light parchment theme</span>
+          </span>
+        </button>
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="ethan-hero-heading">
+      <div class="container">
+        <div class="hero-copy hero-copy--wide">
+          <span class="eyebrow">Product Manager · Las Vegas, Nevada</span>
+          <h1 class="hero-title" id="ethan-hero-heading">
+            Ethan El Bard
+          </h1>
+          <p class="hero-lead">
+            <strong>Product Manager by day; weekend builder by night.</strong> My main gig is leading product strategy and execution — turning messy user problems into calm, clear software. Everything linked below is strictly a <strong>side quest</strong>: tabletop RPG apps for our Cosmere campaigns, an RPG-infused lifting log, a clean RSS reader, and occasional websites for Las Vegas neighbors.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#quests">Browse Side Quests</a>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/ethan-el-bard-407a4b22b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn btn--secondary" href="https://github.com/EElBard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="btn btn--ghost" href="mailto:ethan.elbard@gmail.com">Email Ethan</a>
+          </div>
+
+          <div class="realm-strip">
+            <span class="realm-strip-label">Live Side-Quest Realms</span>
+            <ul class="realm-links">
+              <li><a href="https://investitureforge.bard.quest" target="_blank" rel="noopener noreferrer">investitureforge.bard.quest ↗</a></li>
+              <li><a href="https://cobaltlift.bard.quest" target="_blank" rel="noopener noreferrer">cobaltlift.bard.quest ↗</a></li>
+              <li><a href="https://blendrss.vercel.app" target="_blank" rel="noopener noreferrer">blendrss.vercel.app ↗</a></li>
+              <li><a href="https://bard.quest">bard.quest (Family Home)</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN GIG & BACKGROUND -->
+    <section class="section section--tinted" id="background" aria-labelledby="background-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 · Day Job &amp; Roots</span>
+          <h2 class="section-title" id="background-heading">Product first, code for fun</h2>
+          <p class="section-lead">
+            All of the web apps on this site are side projects built out of curiosity — not a dev agency. Here's how my day job, past life in live production, and after-hours tinkering fit together.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <span class="pillar-folio">MAIN GIG</span>
+            <h3>Product Management</h3>
+            <p>
+              Listening closely to users, cutting through ambiguity, and aligning engineering and design teams around clear outcomes and thoughtful software craft.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-folio">AFTER HOURS</span>
+            <h3>Hands-On Side Quests</h3>
+            <p>
+              Building real tools for my own hobbies — Cosmere &amp; Daggerheart sessions, gym progression, and calmer RSS reading — keeps my product instincts grounded in how things are actually built.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-folio">EARLIER CHAPTER</span>
+            <h3>Live Event Lighting</h3>
+            <p>
+              Started out designing and programming concert and event lighting around Las Vegas (including UNLV Jazz and live productions), which still shapes how I think about timing, rhythm, and polish.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIDE QUESTS DIRECTORY -->
+    <section class="section" id="quests" aria-labelledby="quests-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 · After-Hours Builds</span>
+          <h2 class="section-title" id="quests-heading">Side Quests</h2>
+          <p class="section-lead">
+            A full index of the apps, tabletop tools, open-source experiments, and Las Vegas neighborhood sites I tinker on outside work.
+          </p>
+        </div>
+
+        <div class="tabs-shell reveal" id="quests-tabs">
+          <div class="tablist-wrap">
+            <div class="tablist" role="tablist" aria-label="Side quest categories">
+              <button class="tab-btn" type="button" role="tab" id="tab-featured" data-panel="panel-featured" aria-selected="true" tabindex="0">
+                <span>Featured</span>
+                <span class="tab-count" data-count="featured">5</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-apps" data-panel="panel-apps" aria-selected="false" tabindex="-1">
+                <span>Personal Apps</span>
+                <span class="tab-count" data-count="apps">3</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-tabletop" data-panel="panel-tabletop" aria-selected="false" tabindex="-1">
+                <span>Tabletop &amp; Open Source</span>
+                <span class="tab-count" data-count="tabletop">5</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-local" data-panel="panel-local" aria-selected="false" tabindex="-1">
+                <span>Vegas Local Builds</span>
+                <span class="tab-count" data-count="local">6</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tabpanels-stack">
+            <div role="tabpanel" id="panel-featured" aria-labelledby="tab-featured">
+              <noscript>
+                <div class="tabpanel-inner">
+                  <p class="panel-note">Enable JavaScript to browse all project tabs, or jump directly to live realms: <a href="https://investitureforge.bard.quest">Investiture Forge</a>, <a href="https://cobaltlift.bard.quest">CobaltLift</a>, <a href="https://blendrss.vercel.app">BlendRSS</a>, and <a href="https://theavjack.com">The AV Jack LLC</a>.</p>
+                </div>
+              </noscript>
+            </div>
+            <div role="tabpanel" id="panel-apps" aria-labelledby="tab-apps" hidden="until-found"></div>
+            <div role="tabpanel" id="panel-tabletop" aria-labelledby="tab-tabletop" hidden="until-found"></div>
+            <div role="tabpanel" id="panel-local" aria-labelledby="tab-local" hidden="until-found"></div>
+          </div>
+        </div>
+
+        <aside class="curating-banner reveal" aria-label="Household navigation">
+          <div>
+            <span class="eyebrow" style="margin-bottom:0.35rem;">Part of bard.quest</span>
+            <p>
+              Looking for our shared family home, Holly's portfolio, or details on our March 25, 2027 Spring Faire wedding? Jump straight over to any corner of the household.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="https://bard.quest">← bard.quest Home</a>
+            <a class="btn btn--secondary" href="https://holly.bard.quest">Holly's Portfolio →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-colophon">
+          <a class="brand-mark" href="https://bard.quest">
+            <img class="brand-crest" src="/assets/favicon.svg" alt="" width="28" height="28">
+            <span>ethan.bard.quest</span>
+          </a>
+          <p>
+            Ethan El Bard — Product Manager in Las Vegas, Nevada. All apps and experiments here are after-hours side quests built for fun and curiosity.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Household Realms</h2>
+          <ul class="footer-links">
+            <li><a href="https://bard.quest">bard.quest (Family Home)</a></li>
+            <li><a href="https://holly.bard.quest">holly.bard.quest (Holly's Portfolio)</a></li>
+            <li><a href="https://investitureforge.bard.quest" target="_blank" rel="noopener noreferrer">Investiture Forge ↗</a></li>
+            <li><a href="https://cobaltlift.bard.quest" target="_blank" rel="noopener noreferrer">CobaltLift ↗</a></li>
+            <li><a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Spring Faire Wedding 2027 ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Connect</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/ethan-el-bard-407a4b22b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/EElBard" target="_blank" rel="noopener noreferrer">GitHub (@EElBard) ↗</a></li>
+            <li><a href="mailto:ethan.elbard@gmail.com">ethan.elbard@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Ethan El Bard · ethan.bard.quest</span>
+        <span>Journey before destination.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

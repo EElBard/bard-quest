@@ -2,17 +2,19 @@
 
 Personal & family homepage for **Ethan El Bard** and **Holly Randel** in Las Vegas, Nevada — deployed on Vercel at [bard.quest](https://bard.quest).
 
-- **`/`** (`index.html`) — The Bard Household home base: Ethan (Product Manager & after-hours side quests), Holly's spotlight, tabbed directory of all side projects, and the 2027 Spring Faire wedding countdown.
-- **`/holly`** (`holly.html`) — Holly Randel's dedicated portfolio wing for Children's Services Librarianship, youth & community programming, visual displays, and hands-on creative work.
+- **`bard.quest`** (`index.html`) — The Bard Household home base: quick overview of Ethan & Holly, Ethan's tabbed side quests, Holly's portfolio spotlight, and the 2027 Spring Faire wedding countdown.
+- **`ethan.bard.quest`** (`ethan.html`) — Ethan El Bard's shareable personal page: Product Manager day job, live-event lighting roots, and full tabbed Side Quests index.
+- **`holly.bard.quest`** (`holly.html`) — Holly Randel's shareable portfolio: Children's Services Librarianship, youth & community programming, visual displays, and hands-on creative work.
 
 ## Structure
 
 ```text
 bard-quest/
-├── index.html               # Homepage (bard.quest)
-├── holly.html               # Holly's Portfolio (bard.quest/holly)
+├── index.html               # Family Homepage (bard.quest)
+├── ethan.html               # Ethan's Page (ethan.bard.quest)
+├── holly.html               # Holly's Portfolio (holly.bard.quest)
 ├── 404.html                 # Custom 404 page
-├── vercel.json              # cleanUrls & headers
+├── vercel.json              # Host-based subdomain rewrites, redirects & headers
 ├── assets/                  # Geometric SVG favicon (add real photos under assets/holly/ — no AI images)
 ├── data/
 │   ├── projects.js          # Single source of truth for Ethan's side quests

@@ -362,8 +362,31 @@ function initRevealFallback() {
   });
 }
 
+/* ── 8. Local Preview Link Helper (localhost only) ─────────────────────── */
+
+function initLocalPreviewLinks() {
+  if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') return;
+
+  const map = {
+    'https://bard.quest': '/',
+    'https://bard.quest/': '/',
+    'https://ethan.bard.quest': '/ethan',
+    'https://ethan.bard.quest/': '/ethan',
+    'https://holly.bard.quest': '/holly',
+    'https://holly.bard.quest/': '/holly',
+  };
+
+  document.querySelectorAll('a[href]').forEach((a) => {
+    const raw = a.getAttribute('href');
+    if (raw && Object.hasOwn(map, raw)) {
+      a.setAttribute('href', map[raw]);
+    }
+  });
+}
+
 /* ── Boot ──────────────────────────────────────────────────────────────── */
 
+initLocalPreviewLinks();
 initThemeToggle();
 initMobileNav();
 renderSideQuests();
