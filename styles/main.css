@@ -568,6 +568,14 @@ a:hover {
   align-content: start;
 }
 
+.hero-copy--wide {
+  max-width: 48rem;
+}
+
+.hero-copy--wide .hero-lead {
+  max-width: 43rem;
+}
+
 .hero-title {
   font-size: clamp(2.35rem, 4.8vw, 3.65rem);
   font-weight: 600;
@@ -631,92 +639,6 @@ a:hover {
 .realm-links a:hover {
   color: var(--accent-cobalt);
   border-bottom-color: var(--accent-cobalt);
-}
-
-/* Archival Almanac Dossier Card (Hero right column — pure typography, zero AI art) */
-.almanac-card {
-  background: var(--surface);
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--radius-lg);
-  padding: 0.65rem;
-  box-shadow: var(--shadow-plate);
-}
-
-.almanac-inner {
-  border: 1px solid var(--rule);
-  border-radius: calc(var(--radius-lg) - 6px);
-  padding: clamp(1.35rem, 2.8vw, 1.9rem);
-  background: var(--surface);
-  display: grid;
-  gap: 1.1rem;
-}
-
-.almanac-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid var(--rule);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent-brass);
-}
-
-.almanac-list {
-  margin: 0;
-  display: grid;
-  gap: 0.9rem;
-}
-
-.almanac-row {
-  display: grid;
-  gap: 0.22rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid var(--rule);
-}
-
-.almanac-row:last-child {
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-.almanac-row dt {
-  font-family: var(--font-mono);
-  font-size: 0.69rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
-
-.almanac-row dd {
-  margin: 0;
-  font-size: 0.94rem;
-  color: var(--ink);
-  line-height: 1.5;
-}
-
-.almanac-row dd strong {
-  font-weight: 600;
-}
-
-.almanac-sub {
-  color: var(--ink-soft);
-  font-size: 0.88rem;
-}
-
-.almanac-footer {
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--rule);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.75rem;
-  font-family: var(--font-mono);
-  font-size: 0.71rem;
-  color: var(--ink-muted);
 }
 
 /* Classic Library Catalog Index Card (for Holly's Portfolio wing & /holly hero) */
