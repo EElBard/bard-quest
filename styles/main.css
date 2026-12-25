@@ -633,51 +633,177 @@ a:hover {
   border-bottom-color: var(--accent-cobalt);
 }
 
-/* Archival Bookplate Frame for bespoke illustrations */
-.bookplate {
-  margin: 0;
+/* Archival Almanac Dossier Card (Hero right column — pure typography, zero AI art) */
+.almanac-card {
   background: var(--surface);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-lg);
-  padding: 0.75rem;
+  padding: 0.65rem;
   box-shadow: var(--shadow-plate);
 }
 
-.bookplate-mat {
-  border-radius: calc(var(--radius-lg) - 6px);
-  overflow: hidden;
+.almanac-inner {
   border: 1px solid var(--rule);
-  background: #f7f3ea;
+  border-radius: calc(var(--radius-lg) - 6px);
+  padding: clamp(1.35rem, 2.8vw, 1.9rem);
+  background: var(--surface);
+  display: grid;
+  gap: 1.1rem;
 }
 
-.bookplate img {
-  width: 100%;
-  display: block;
-  object-fit: cover;
-  transition: filter 0.25s ease;
-}
-
-/* Soft candlelit warmth in dark mode so parchment bookplates sit naturally on dark slate */
-@media (prefers-color-scheme: dark) {
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .bookplate img {
-    filter: brightness(0.91) contrast(1.03);
-  }
-}
-
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .bookplate img {
-  filter: brightness(0.91) contrast(1.03);
-}
-
-.bookplate figcaption {
+.almanac-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.7rem 0.4rem 0.15rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--rule);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+}
+
+.almanac-list {
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.almanac-row {
+  display: grid;
+  gap: 0.22rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.almanac-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.almanac-row dt {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   color: var(--ink-muted);
-  letter-spacing: 0.04em;
+}
+
+.almanac-row dd {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.almanac-row dd strong {
+  font-weight: 600;
+}
+
+.almanac-sub {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.almanac-footer {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ink-muted);
+}
+
+/* Classic Library Catalog Index Card (for Holly's Portfolio wing & /holly hero) */
+.catalog-card {
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.catalog-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.35rem;
+  background: var(--surface-tint);
+  border-bottom: 2px solid var(--accent-sage);
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-sage);
+  font-weight: 600;
+}
+
+.catalog-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.catalog-lines li {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.85rem 1.35rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 480px) {
+  .catalog-lines li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+.catalog-lines li:last-child {
+  border-bottom: none;
+}
+
+.catalog-key {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.catalog-val {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.catalog-val--soft {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.catalog-punch {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 1.35rem;
+  border-top: 1px solid var(--rule);
+  background: var(--surface-tint);
+}
+
+.catalog-punch-hole {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--rule-strong);
+  background: var(--bg);
 }
 
 /* ── The Party (About Ethan & Holly) ───────────────────────────────────── */
@@ -1195,50 +1321,47 @@ a:hover {
   color: var(--ink);
 }
 
-/* ── Spring Faire Wedding Milestone Banner ─────────────────────────────── */
+/* ── Spring Faire Wedding Milestone Broadside ──────────────────────────── */
 
 .milestone-card {
   background: var(--surface);
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-lg);
-  overflow: hidden;
+  padding: 0.65rem;
   box-shadow: var(--shadow-md);
 }
 
-.milestone-media {
-  position: relative;
-  border-bottom: 1px solid var(--rule);
-  background: #f7f3ea;
-}
-
-.milestone-media img {
-  width: 100%;
-  aspect-ratio: 16 / 8.2;
-  object-fit: cover;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .milestone-media img {
-    filter: brightness(0.88) contrast(1.04);
-  }
-}
-
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .milestone-media img {
-  filter: brightness(0.88) contrast(1.04);
-}
-
-.milestone-body {
-  padding: clamp(1.6rem, 3.5vw, 2.6rem);
+.milestone-inner {
+  border: 1px solid var(--rule);
+  border-radius: calc(var(--radius-lg) - 6px);
+  padding: clamp(1.75rem, 4vw, 3rem);
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) auto;
+  grid-template-columns: auto minmax(0, 1.3fr) auto;
   gap: 1.5rem 2.5rem;
   align-items: center;
 }
 
-@media (max-width: 780px) {
-  .milestone-body {
+@media (max-width: 880px) {
+  .milestone-inner {
     grid-template-columns: 1fr;
+    gap: 1.35rem;
   }
+}
+
+.milestone-monogram {
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--accent-brass);
+  background: var(--accent-brass-bg);
+  color: var(--accent-brass);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
 }
 
 .milestone-copy {

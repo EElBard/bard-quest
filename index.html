@@ -22,7 +22,6 @@
   <meta property="og:description" content="Product management by day, tabletop realms &amp; side quests by night — plus Holly Randel's portfolio and our 2027 Spring Faire wedding.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bard.quest/">
-  <meta property="og:image" content="https://bard.quest/assets/bard-quest-hero.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,24 +103,47 @@
           </div>
         </div>
 
-        <figure class="bookplate">
-          <div class="bookplate-mat">
-            <picture>
-              <source srcset="/assets/bard-quest-hero.webp" type="image/webp">
-              <img
-                src="/assets/bard-quest-hero.jpg"
-                alt="An archival illustration of a sunlit study desk overlooking desert red rock canyons, with an open constellation notebook, brass compass, cobalt twenty-sided die, clothbound books, and a brass desk lamp."
-                width="1152"
-                height="864"
-                fetchpriority="high"
-                decoding="async">
-            </picture>
+        <aside class="almanac-card" aria-label="Household summary index">
+          <div class="almanac-inner">
+            <div class="almanac-header">
+              <span>Field Almanac · bard.quest</span>
+              <span>36.17° N</span>
+            </div>
+
+            <dl class="almanac-list">
+              <div class="almanac-row">
+                <dt>Day Jobs</dt>
+                <dd>
+                  <strong>Ethan</strong> — Product Manager<br>
+                  <span class="almanac-sub"><strong>Holly</strong> — Children's Services Librarian</span>
+                </dd>
+              </div>
+              <div class="almanac-row">
+                <dt>After-Hours Realms</dt>
+                <dd>
+                  Cosmere RPG tooling, offline strength tracking, RSS streams &amp; local Vegas sites
+                </dd>
+              </div>
+              <div class="almanac-row">
+                <dt>At the Table</dt>
+                <dd>
+                  The Stormlight Archive · Mistborn · Daggerheart · DC20
+                </dd>
+              </div>
+              <div class="almanac-row">
+                <dt>Next Milestone</dt>
+                <dd>
+                  <strong>Spring Faire Wedding</strong> · March 25, 2027 · Las Vegas
+                </dd>
+              </div>
+            </dl>
+
+            <div class="almanac-footer">
+              <span>Est. Las Vegas, NV</span>
+              <span>Folio I–IV</span>
+            </div>
           </div>
-          <figcaption>
-            <span>Plate I · The Study Desk</span>
-            <span>Mojave Valley · 36.17° N</span>
-          </figcaption>
-        </figure>
+        </aside>
       </div>
     </section>
 
@@ -257,24 +279,37 @@
     <!-- HOLLY'S PORTFOLIO SPOTLIGHT -->
     <section class="section section--tinted" id="holly-wing" aria-labelledby="holly-wing-heading">
       <div class="container spotlight-grid">
-        <figure class="bookplate reveal">
-          <div class="bookplate-mat">
-            <picture>
-              <source srcset="/assets/holly-atelier.webp" type="image/webp">
-              <img
-                src="/assets/holly-atelier.jpg"
-                alt="An archival illustration of a sunlit children's library reading nook and craft table with picture books, handmade paper star garlands, pressed botanicals in a sketchbook, colored pencils, and a cozy reading chair."
-                width="1152"
-                height="864"
-                loading="lazy"
-                decoding="async">
-            </picture>
+        <aside class="catalog-card reveal" aria-label="Holly Randel portfolio catalog card">
+          <div class="catalog-top">
+            <span>Catalog · bard.quest/holly</span>
+            <span>NV · LV · YPL</span>
           </div>
-          <figcaption>
-            <span>Plate II · The Reading Nook</span>
-            <span>bard.quest/holly</span>
-          </figcaption>
-        </figure>
+          <ul class="catalog-lines">
+            <li>
+              <span class="catalog-key">Creator</span>
+              <span class="catalog-val">Holly Randel</span>
+            </li>
+            <li>
+              <span class="catalog-key">Role</span>
+              <span class="catalog-val">Children's Services Librarian</span>
+            </li>
+            <li>
+              <span class="catalog-key">Specialties</span>
+              <span class="catalog-val--soft">Early literacy, youth storytimes, branch events &amp; seasonal displays</span>
+            </li>
+            <li>
+              <span class="catalog-key">Collections</span>
+              <span class="catalog-val--soft">Library Programs · Events &amp; Displays · Creative Craft</span>
+            </li>
+            <li>
+              <span class="catalog-key">Archive</span>
+              <span class="catalog-val--soft">Structured for Holly's real program &amp; craft photography</span>
+            </li>
+          </ul>
+          <div class="catalog-punch" aria-hidden="true">
+            <span class="catalog-punch-hole"></span>
+          </div>
+        </aside>
 
         <div class="spotlight-copy reveal">
           <span class="eyebrow">Folio 03 · Featured Portfolio</span>
@@ -307,19 +342,8 @@
     <section class="section" id="wedding" aria-labelledby="wedding-heading">
       <div class="container">
         <article class="milestone-card reveal">
-          <div class="milestone-media">
-            <picture>
-              <source srcset="/assets/spring-faire.webp" type="image/webp">
-              <img
-                src="/assets/spring-faire.jpg"
-                alt="An editorial illustration of a romantic twilight Renaissance spring garden pavilion draped in blossoms and glowing brass lanterns overlooking desert hills under a starry sky."
-                width="1344"
-                height="756"
-                loading="lazy"
-                decoding="async">
-            </picture>
-          </div>
-          <div class="milestone-body">
+          <div class="milestone-inner">
+            <div class="milestone-monogram" aria-hidden="true">E ✦ H</div>
             <div class="milestone-copy">
               <span class="eyebrow">Folio 04 · Family Milestone</span>
               <h2 class="milestone-title" id="wedding-heading">Ethan &amp; Holly — A Spring Faire Wedding</h2>

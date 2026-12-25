@@ -13,7 +13,7 @@ bard-quest/
 ├── holly.html               # Holly's Portfolio (bard.quest/holly)
 ├── 404.html                 # Custom 404 page
 ├── vercel.json              # cleanUrls & headers
-├── assets/                  # Custom archival illustrations & SVG favicon
+├── assets/                  # Geometric SVG favicon (add real photos under assets/holly/ — no AI images)
 ├── data/
 │   ├── projects.js          # Single source of truth for Ethan's side quests
 │   └── holly-portfolio.js   # Single source of truth for Holly's portfolio collections
