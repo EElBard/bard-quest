@@ -2,7 +2,7 @@
 
 Personal & family homepage for **Ethan El Bard** and **Holly Randel** in Las Vegas, Nevada — deployed on Vercel at [bard.quest](https://bard.quest).
 
-- **`bard.quest`** (`index.html`) — The Bard Household home base: quick overview of Ethan & Holly, Ethan's tabbed side quests, Holly's portfolio spotlight, and the 2027 Spring Faire wedding countdown.
+- **`bard.quest`** (`home.html`) — The Bard Household home base: quick overview of Ethan & Holly, Ethan's tabbed side quests, Holly's portfolio spotlight, and the 2027 Spring Faire wedding countdown.
 - **`ethan.bard.quest`** (`ethan.html`) — Ethan El Bard's shareable personal page: Product Manager day job, live-event lighting roots, and full tabbed Side Quests index.
 - **`holly.bard.quest`** (`holly.html`) — Holly Randel's shareable portfolio: Children's Services Librarianship, youth & community programming, visual displays, and hands-on creative work.
 
@@ -10,7 +10,7 @@ Personal & family homepage for **Ethan El Bard** and **Holly Randel** in Las Veg
 
 ```text
 bard-quest/
-├── index.html               # Family Homepage (bard.quest)
+├── home.html                # Family Homepage (bard.quest)
 ├── ethan.html               # Ethan's Page (ethan.bard.quest)
 ├── holly.html               # Holly's Portfolio (holly.bard.quest)
 ├── 404.html                 # Custom 404 page

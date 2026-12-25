@@ -34,6 +34,10 @@
         { "type": "host", "value": "holly.bard.quest" }
       ],
       "destination": "/holly"
+    },
+    {
+      "source": "/",
+      "destination": "/home"
     }
   ],
   "headers": [
