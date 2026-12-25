@@ -213,7 +213,7 @@ function renderSideQuests() {
     featured:
       'A quick cross-section of the side quests I spend the most evenings on — live realms on bard.quest, open-source tabletop tooling, and a Vegas production build.',
     apps:
-      'Standalone web apps built for my own tabletop nights, lifting sessions, and calmer daily reading — two of them living right here on bard.quest subdomains.',
+      'Standalone web apps built for my own tabletop nights, lifting sessions, and calmer daily reading — all three living right here on bard.quest subdomains.',
     tabletop:
       'Character builders, GM workbenches, and open-source experiments born out of Stormlight Archive, Mistborn, Daggerheart, and DC20 campaigns.',
     local:
