@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+
+  <title>Holly Randel — Portfolio | bard.quest</title>
+  <meta name="description" content="Portfolio of Holly Randel — Children's Services Librarian and community program designer in Las Vegas, Nevada. Youth programming, early literacy, community events, and creative projects.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://bard.quest/holly">
+
+  <meta property="og:title" content="Holly Randel — Portfolio | bard.quest">
+  <meta property="og:description" content="Children's Services Librarian &amp; Community Program Designer in Las Vegas — youth programs, storytimes, events, displays, and creative work.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bard.quest/holly">
+  <meta property="og:image" content="https://bard.quest/assets/holly-atelier.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="/" aria-label="bard.quest home">
+        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="30" height="30">
+        <span>bard.quest</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/#party">About Us</a>
+          <a href="/#quests">Side Quests</a>
+          <a href="/holly" aria-current="page">Holly's Portfolio</a>
+          <a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">
+            2027 Wedding<span class="nav-external-arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" title="Toggle color theme">
+          <span class="theme-option--to-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span class="sr-only">Switch to dark study theme</span>
+          </span>
+          <span class="theme-option--to-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only">Switch to light parchment theme</span>
+          </span>
+        </button>
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="holly-hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Portfolio · Las Vegas, Nevada</span>
+          <h1 class="hero-title" id="holly-hero-heading">
+            Holly Randel
+          </h1>
+          <p class="hero-lead">
+            <strong>Children's Services Librarian &amp; Community Program Designer.</strong> I design interactive storytimes, youth &amp; family library programming, seasonal displays, and hands-on creative experiences that turn public spaces into welcoming places of wonder.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#collections">Browse Portfolio Collections</a>
+            <a class="btn btn--secondary" href="/">← Back to bard.quest</a>
+          </div>
+
+          <div class="realm-strip">
+            <span class="realm-strip-label">Sections on this page</span>
+            <ul class="realm-links">
+              <li><a href="#practice">Focus &amp; Practice</a></li>
+              <li><a href="#collections">Program &amp; Creative Collections</a></li>
+              <li><a href="#contact">Connect</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="bookplate">
+          <div class="bookplate-mat">
+            <picture>
+              <source srcset="/assets/holly-atelier.webp" type="image/webp">
+              <img
+                src="/assets/holly-atelier.jpg"
+                alt="An archival illustration of a sunlit children's library reading nook and creative craft table with picture books, paper star garlands, pressed botanicals in a sketchbook, colored pencils, and a cozy reading chair."
+                width="1152"
+                height="864"
+                fetchpriority="high"
+                decoding="async">
+            </picture>
+          </div>
+          <figcaption>
+            <span>Holly's Reading Nook &amp; Atelier</span>
+            <span>bard.quest/holly</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PRACTICE PILLARS -->
+    <section class="section section--tinted" id="practice" aria-labelledby="practice-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 · Practice &amp; Focus</span>
+          <h2 class="section-title" id="practice-heading">How I build community</h2>
+          <p class="section-lead">
+            From early-literacy mornings for toddlers to neighborhood workshops and visual displays, my work sits at the intersection of public librarianship, thoughtful programming, and creative craft.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <span class="pillar-folio">PILLAR 01</span>
+            <h3>Youth &amp; Early Literacy</h3>
+            <p>
+              Interactive storytimes, playful reading challenges, and welcoming book discovery tailored for young learners, elementary readers, and their families.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-folio">PILLAR 02</span>
+            <h3>Community Programming</h3>
+            <p>
+              End-to-end event planning, branch scheduling, partner outreach, and warm day-of hosting that make neighborhood libraries lively third places in Las Vegas.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-folio">PILLAR 03</span>
+            <h3>Hands-On Craft &amp; Displays</h3>
+            <p>
+              Seasonal book displays, passive craft corners, visual signage, and take-home DIY kits designed to invite curiosity the moment a family walks in.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO COLLECTIONS -->
+    <section class="section" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 · Curated Work</span>
+          <h2 class="section-title" id="collections-heading">Portfolio Collections</h2>
+          <p class="section-lead">
+            Organized by area of practice — library programming, community events &amp; displays, and hands-on creative work. Featured case studies and photos are being curated and added here.
+          </p>
+        </div>
+
+        <div class="tabs-shell reveal" id="holly-tabs">
+          <div class="tablist-wrap">
+            <div class="tablist" role="tablist" aria-label="Holly portfolio categories">
+              <button class="tab-btn" type="button" role="tab" id="holly-tab-all" data-panel="holly-panel-all" aria-selected="true" tabindex="0">
+                <span>All Collections</span>
+                <span class="tab-count" data-count="all">6</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="holly-tab-programs" data-panel="holly-panel-programs" aria-selected="false" tabindex="-1">
+                <span>Library Programs</span>
+                <span class="tab-count" data-count="programs">2</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="holly-tab-events" data-panel="holly-panel-events" aria-selected="false" tabindex="-1">
+                <span>Events &amp; Displays</span>
+                <span class="tab-count" data-count="events">2</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="holly-tab-creative" data-panel="holly-panel-creative" aria-selected="false" tabindex="-1">
+                <span>Creative Craft</span>
+                <span class="tab-count" data-count="creative">2</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tabpanels-stack">
+            <div role="tabpanel" id="holly-panel-all" aria-labelledby="holly-tab-all">
+              <noscript>
+                <div class="tabpanel-inner">
+                  <p class="panel-note">Enable JavaScript to browse Holly's filtered portfolio collections covering Storytime &amp; Early Literacy, Youth Reading, Community Events, Displays, and Creative Craft.</p>
+                </div>
+              </noscript>
+            </div>
+            <div role="tabpanel" id="holly-panel-programs" aria-labelledby="holly-tab-programs" hidden="until-found"></div>
+            <div role="tabpanel" id="holly-panel-events" aria-labelledby="holly-tab-events" hidden="until-found"></div>
+            <div role="tabpanel" id="holly-panel-creative" aria-labelledby="holly-tab-creative" hidden="until-found"></div>
+          </div>
+        </div>
+
+        <aside class="curating-banner reveal" id="contact" aria-label="Portfolio updates note">
+          <div>
+            <span class="eyebrow" style="margin-bottom:0.35rem;">Living Archive</span>
+            <p>
+              New program recaps, display photos, and creative write-ups are added straight through <code>data/holly-portfolio.js</code> — no complex CMS required. Want to collaborate on a youth program, library event, or community project in Las Vegas? Reach out through the Bard household home base.
+            </p>
+          </div>
+          <a class="btn btn--secondary" href="/">← Return to bard.quest</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-colophon">
+          <a class="brand-mark" href="/">
+            <img class="brand-crest" src="/assets/favicon.svg" alt="" width="28" height="28">
+            <span>bard.quest</span>
+          </a>
+          <p>
+            Holly Randel's portfolio wing on <strong>bard.quest</strong> — Children's Services Librarian &amp; community builder in Las Vegas, Nevada.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Explore bard.quest</h2>
+          <ul class="footer-links">
+            <li><a href="/">Home (Ethan &amp; Holly)</a></li>
+            <li><a href="/#quests">Ethan's Side Quests</a></li>
+            <li><a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Spring Faire Wedding 2027 ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Household Realms</h2>
+          <ul class="footer-links">
+            <li><a href="https://investitureforge.bard.quest" target="_blank" rel="noopener noreferrer">Investiture Forge ↗</a></li>
+            <li><a href="https://cobaltlift.bard.quest" target="_blank" rel="noopener noreferrer">CobaltLift ↗</a></li>
+            <li><a href="https://blendrss.vercel.app" target="_blank" rel="noopener noreferrer">BlendRSS ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Holly Randel · bard.quest/holly</span>
+        <span>Las Vegas, Nevada</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

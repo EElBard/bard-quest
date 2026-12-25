@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+
+  <title>bard.quest — Ethan &amp; Holly's Home on the Web</title>
+  <meta name="description" content="The personal &amp; family homepage of Ethan El Bard (Product Manager &amp; weekend tinkerer) and Holly Randel (Children's Services Librarian) in Las Vegas — housing Ethan's side quests, Holly's portfolio, and their 2027 Spring Faire wedding.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://bard.quest/">
+
+  <meta property="og:title" content="bard.quest — Ethan &amp; Holly's Home on the Web">
+  <meta property="og:description" content="Product management by day, tabletop realms &amp; side quests by night — plus Holly Randel's portfolio and our 2027 Spring Faire wedding.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bard.quest/">
+  <meta property="og:image" content="https://bard.quest/assets/bard-quest-hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="/" aria-label="bard.quest home">
+        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="30" height="30">
+        <span>bard.quest</span>
+      </a>
+
+      <div class="header-nav-group">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+          <a href="/" aria-current="page">Home</a>
+          <a href="#party">About Us</a>
+          <a href="#quests">Side Quests</a>
+          <a href="/holly">Holly's Portfolio</a>
+          <a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">
+            2027 Wedding<span class="nav-external-arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" title="Toggle color theme">
+          <span class="theme-option--to-dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span class="sr-only">Switch to dark study theme</span>
+          </span>
+          <span class="theme-option--to-light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="sr-only">Switch to light parchment theme</span>
+          </span>
+        </button>
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Las Vegas, Nevada · The Bard Household</span>
+          <h1 class="hero-title" id="hero-heading">
+            Ethan &amp; Holly's <em>corner</em> of the internet.
+          </h1>
+          <p class="hero-lead">
+            Welcome to <strong>bard.quest</strong> — a shared home for our family milestones, <strong>Holly's portfolio</strong>, and the web projects Ethan tinkers on after hours. By day, Ethan works as a <strong>Product Manager</strong> and Holly is a <strong>Children's Services Librarian</strong>; on weekends, we're rolling dice across the Cosmere, lifting heavy, and planning a Spring Renaissance Faire wedding.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#quests">Explore Side Quests</a>
+            <a class="btn btn--secondary" href="/holly">Visit Holly's Portfolio →</a>
+          </div>
+
+          <div class="realm-strip">
+            <span class="realm-strip-label">Active Household Realms</span>
+            <ul class="realm-links">
+              <li><a href="https://investitureforge.bard.quest" target="_blank" rel="noopener noreferrer">investitureforge.bard.quest ↗</a></li>
+              <li><a href="https://cobaltlift.bard.quest" target="_blank" rel="noopener noreferrer">cobaltlift.bard.quest ↗</a></li>
+              <li><a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">bardwedding2027.com ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="bookplate">
+          <div class="bookplate-mat">
+            <picture>
+              <source srcset="/assets/bard-quest-hero.webp" type="image/webp">
+              <img
+                src="/assets/bard-quest-hero.jpg"
+                alt="An archival illustration of a sunlit study desk overlooking desert red rock canyons, with an open constellation notebook, brass compass, cobalt twenty-sided die, clothbound books, and a brass desk lamp."
+                width="1152"
+                height="864"
+                fetchpriority="high"
+                decoding="async">
+            </picture>
+          </div>
+          <figcaption>
+            <span>Plate I · The Study Desk</span>
+            <span>Mojave Valley · 36.17° N</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- THE PARTY (ABOUT ETHAN & HOLLY) -->
+    <section class="section section--tinted" id="party" aria-labelledby="party-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Folio 01 · The Party of Two</span>
+          <h2 class="section-title" id="party-heading">Who lives here</h2>
+          <p class="section-lead">
+            One Product Manager who builds tabletop apps for fun, one Children's Services Librarian who turns public spaces into joyful community hubs, and a shared love for fantasy worlds and good conversation.
+          </p>
+        </div>
+
+        <div class="party-grid reveal">
+          <!-- ETHAN -->
+          <article class="member-card">
+            <header class="member-head">
+              <h3 class="member-name">Ethan El Bard</h3>
+              <span class="member-role member-role--ethan">Product Manager</span>
+            </header>
+            <div class="member-body">
+              <p>
+                <strong>My main gig is Product Management</strong> — aligning teams, listening closely to users, and turning messy workflows into calm, purposeful products. Before product, I spent years designing and programming <strong>live event lighting</strong> for concerts and shows around Las Vegas, which still shapes how I think about rhythm, clarity, and craft.
+              </p>
+              <p>
+                Everything linked below is strictly a <strong>side quest</strong>: weekend apps for our Cosmere &amp; tabletop campaigns, an RPG-infused lifting tracker for my own gym sessions, a quiet RSS reader, and occasional sites for Las Vegas neighbors.
+              </p>
+              <ul class="trait-list" aria-label="Ethan's interests">
+                <li>Product Strategy &amp; Craft</li>
+                <li>Cosmere &amp; Tabletop RPGs</li>
+                <li>Strength Training</li>
+                <li>Event Lighting Roots</li>
+                <li>Indie Music</li>
+              </ul>
+            </div>
+            <footer class="member-footer">
+              <a class="inline-link" href="https://www.linkedin.com/in/ethan-el-bard-407a4b22b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a class="inline-link" href="https://github.com/EElBard" target="_blank" rel="noopener noreferrer">GitHub (@EElBard) ↗</a>
+              <a class="inline-link" href="mailto:ethan.elbard@gmail.com">Email Ethan</a>
+            </footer>
+          </article>
+
+          <!-- HOLLY -->
+          <article class="member-card">
+            <header class="member-head">
+              <h3 class="member-name">Holly Randel</h3>
+              <span class="member-role member-role--holly">Children's Services Librarian</span>
+            </header>
+            <div class="member-body">
+              <p>
+                <strong>Children's Services Librarian &amp; Community Program Designer</strong> in Las Vegas — creating early-literacy storytimes, hands-on craft workshops, seasonal book displays, and welcoming neighborhood events for kids and families.
+              </p>
+              <p>
+                Holly's wing of <strong>bard.quest</strong> is her dedicated portfolio space for library programming highlights, community event curation, and personal creative projects.
+              </p>
+              <ul class="trait-list" aria-label="Holly's focus areas">
+                <li>Early Literacy &amp; Storytime</li>
+                <li>Youth Programming</li>
+                <li>Community Events</li>
+                <li>Hands-On Craft &amp; Displays</li>
+                <li>Books &amp; Third Spaces</li>
+              </ul>
+            </div>
+            <footer class="member-footer">
+              <a class="btn btn--secondary" href="/holly">Open Holly's Portfolio →</a>
+            </footer>
+          </article>
+        </div>
+
+        <!-- ORIGIN NOTE -->
+        <aside class="origin-note reveal" aria-label="Our story">
+          <div class="origin-note-copy">
+            <span class="eyebrow">How the quest began</span>
+            <p>
+              It started at the <strong>East Las Vegas Library</strong> — Ethan wandered over to meet the new Scheduling Specialist, neither of us could stop talking after clocking out, and we've been yapping ever since. Next chapter: our Spring Renaissance Faire wedding on <strong>March 25, 2027</strong>.
+            </p>
+          </div>
+          <a class="inline-link" href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Read our full story on bardwedding2027.com ↗</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SIDE QUESTS (ETHAN'S PROJECTS) -->
+    <section class="section" id="quests" aria-labelledby="quests-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Folio 02 · After-Hours Builds</span>
+          <h2 class="section-title" id="quests-heading">Ethan's Side Quests</h2>
+          <p class="section-lead">
+            Product management pays the bills; building small, opinionated web apps keeps the curiosity sharp. Browse by realm — from active tools on <code>bard.quest</code> to tabletop prototypes and Las Vegas neighborhood builds.
+          </p>
+        </div>
+
+        <div class="tabs-shell reveal" id="quests-tabs">
+          <div class="tablist-wrap">
+            <div class="tablist" role="tablist" aria-label="Side quest categories">
+              <button class="tab-btn" type="button" role="tab" id="tab-featured" data-panel="panel-featured" aria-selected="true" tabindex="0">
+                <span>Featured</span>
+                <span class="tab-count" data-count="featured">5</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-apps" data-panel="panel-apps" aria-selected="false" tabindex="-1">
+                <span>Personal Apps</span>
+                <span class="tab-count" data-count="apps">3</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-tabletop" data-panel="panel-tabletop" aria-selected="false" tabindex="-1">
+                <span>Tabletop &amp; Open Source</span>
+                <span class="tab-count" data-count="tabletop">5</span>
+              </button>
+              <button class="tab-btn" type="button" role="tab" id="tab-local" data-panel="panel-local" aria-selected="false" tabindex="-1">
+                <span>Vegas Local Builds</span>
+                <span class="tab-count" data-count="local">6</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tabpanels-stack">
+            <div role="tabpanel" id="panel-featured" aria-labelledby="tab-featured">
+              <noscript>
+                <div class="tabpanel-inner">
+                  <p class="panel-note">Enable JavaScript to browse all project tabs, or jump directly to our live realms: <a href="https://investitureforge.bard.quest">Investiture Forge</a>, <a href="https://cobaltlift.bard.quest">CobaltLift</a>, <a href="https://blendrss.vercel.app">BlendRSS</a>, and <a href="https://theavjack.com">The AV Jack LLC</a>.</p>
+                </div>
+              </noscript>
+            </div>
+            <div role="tabpanel" id="panel-apps" aria-labelledby="tab-apps" hidden="until-found"></div>
+            <div role="tabpanel" id="panel-tabletop" aria-labelledby="tab-tabletop" hidden="until-found"></div>
+            <div role="tabpanel" id="panel-local" aria-labelledby="tab-local" hidden="until-found"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOLLY'S PORTFOLIO SPOTLIGHT -->
+    <section class="section section--tinted" id="holly-wing" aria-labelledby="holly-wing-heading">
+      <div class="container spotlight-grid">
+        <figure class="bookplate reveal">
+          <div class="bookplate-mat">
+            <picture>
+              <source srcset="/assets/holly-atelier.webp" type="image/webp">
+              <img
+                src="/assets/holly-atelier.jpg"
+                alt="An archival illustration of a sunlit children's library reading nook and craft table with picture books, handmade paper star garlands, pressed botanicals in a sketchbook, colored pencils, and a cozy reading chair."
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async">
+            </picture>
+          </div>
+          <figcaption>
+            <span>Plate II · The Reading Nook</span>
+            <span>bard.quest/holly</span>
+          </figcaption>
+        </figure>
+
+        <div class="spotlight-copy reveal">
+          <span class="eyebrow">Folio 03 · Featured Portfolio</span>
+          <h2 class="section-title" id="holly-wing-heading">Holly Randel's Portfolio</h2>
+          <p class="section-lead">
+            A dedicated wing of <strong>bard.quest</strong> showcasing Holly's work as a Children's Services Librarian and community builder — from early-literacy storytimes and seasonal youth programming to handmade displays and creative projects.
+          </p>
+          <ul class="pillar-mini-list">
+            <li>
+              <span class="folio-num">01</span>
+              <span><strong>Youth &amp; Early Literacy</strong> — Storytimes, reading initiatives, and joyful discovery arcs for kids &amp; caregivers.</span>
+            </li>
+            <li>
+              <span class="folio-num">02</span>
+              <span><strong>Community Events &amp; Spaces</strong> — Welcoming branch gatherings, workshops, and local partnerships across Las Vegas.</span>
+            </li>
+            <li>
+              <span class="folio-num">03</span>
+              <span><strong>Hands-On Craft &amp; Displays</strong> — Seasonal endcaps, passive craft corners, and take-home maker kits.</span>
+            </li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/holly">Explore Holly's Portfolio →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAMILY MILESTONE — SPRING FAIRE WEDDING 2027 -->
+    <section class="section" id="wedding" aria-labelledby="wedding-heading">
+      <div class="container">
+        <article class="milestone-card reveal">
+          <div class="milestone-media">
+            <picture>
+              <source srcset="/assets/spring-faire.webp" type="image/webp">
+              <img
+                src="/assets/spring-faire.jpg"
+                alt="An editorial illustration of a romantic twilight Renaissance spring garden pavilion draped in blossoms and glowing brass lanterns overlooking desert hills under a starry sky."
+                width="1344"
+                height="756"
+                loading="lazy"
+                decoding="async">
+            </picture>
+          </div>
+          <div class="milestone-body">
+            <div class="milestone-copy">
+              <span class="eyebrow">Folio 04 · Family Milestone</span>
+              <h2 class="milestone-title" id="wedding-heading">Ethan &amp; Holly — A Spring Faire Wedding</h2>
+              <p class="section-lead">
+                We're tying the knot with a whimsical, Renaissance-inspired Spring Faire celebration in Las Vegas — costumes warmly encouraged, merriment guaranteed.
+              </p>
+              <div class="milestone-meta">
+                <span>March 25, 2027</span>
+                <span>·</span>
+                <span>4:30 PM</span>
+                <span>·</span>
+                <span>Las Vegas, Nevada</span>
+              </div>
+            </div>
+            <div class="milestone-actions">
+              <span class="countdown-chip" id="wedding-countdown">Spring 2027 · Las Vegas</span>
+              <a class="btn btn--primary" href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">
+                Visit Wedding Site ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-colophon">
+          <a class="brand-mark" href="/">
+            <img class="brand-crest" src="/assets/favicon.svg" alt="" width="28" height="28">
+            <span>bard.quest</span>
+          </a>
+          <p>
+            The personal &amp; family homepage of Ethan El Bard and Holly Randel in Las Vegas, Nevada. Day job: Product Management &amp; Children's Services Librarianship. Everything built here is for joy, curiosity, and the table.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Household Realms</h2>
+          <ul class="footer-links">
+            <li><a href="/holly">Holly's Portfolio (/holly)</a></li>
+            <li><a href="https://investitureforge.bard.quest" target="_blank" rel="noopener noreferrer">Investiture Forge ↗</a></li>
+            <li><a href="https://cobaltlift.bard.quest" target="_blank" rel="noopener noreferrer">CobaltLift ↗</a></li>
+            <li><a href="https://blendrss.vercel.app" target="_blank" rel="noopener noreferrer">BlendRSS ↗</a></li>
+            <li><a href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Spring Faire Wedding 2027 ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Elsewhere</h2>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/ethan-el-bard-407a4b22b" target="_blank" rel="noopener noreferrer">Ethan on LinkedIn ↗</a></li>
+            <li><a href="https://github.com/EElBard" target="_blank" rel="noopener noreferrer">GitHub (@EElBard) ↗</a></li>
+            <li><a href="mailto:ethan.elbard@gmail.com">ethan.elbard@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© The Bard Household · Las Vegas, NV</span>
+        <span>Journey before destination.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

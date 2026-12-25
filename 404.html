@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Off the Map — bard.quest</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="/">
+        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="30" height="30">
+        <span>bard.quest</span>
+      </a>
+      <a class="inline-link" href="/">← Back to Home</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container not-found-shell">
+      <span class="eyebrow">404 · Uncharted Territory</span>
+      <h1>You wandered off the map.</h1>
+      <p>
+        This folio doesn't exist yet on <strong>bard.quest</strong>. Head back to the household index or step over to Holly's portfolio.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/">Return to bard.quest</a>
+        <a class="btn btn--secondary" href="/holly">Visit Holly's Portfolio</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
