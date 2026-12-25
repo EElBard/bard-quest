@@ -4,7 +4,7 @@ Personal & family homepage for **Ethan El Bard** and **Holly Randel** in Las Veg
 
 - **`bard.quest`** (`home.html`) — The Bard Household home base: quick overview of Ethan & Holly, Ethan's tabbed side quests, Holly's portfolio spotlight, and the 2027 Spring Faire wedding countdown.
 - **`ethan.bard.quest`** (`ethan.html`) — Ethan El Bard's shareable personal page: Product Manager day job, live-event lighting roots, and full tabbed Side Quests index.
-- **`holly.bard.quest`** (`holly.html`) — Holly Randel's shareable portfolio: Children's Services Librarianship, youth & community programming, visual displays, and hands-on creative work.
+- **`holly.bard.quest`** (`holly.html`) — Holly Randel, MLIS's dedicated library-styled portfolio: Youth Services Librarianship at Enterprise Library, branch leadership, original Storyroom escape rooms, LegendCon, and 2,000-guest signature events.
 
 ## Structure
 
@@ -12,17 +12,19 @@ Personal & family homepage for **Ethan El Bard** and **Holly Randel** in Las Veg
 bard-quest/
 ├── home.html                # Family Homepage (bard.quest)
 ├── ethan.html               # Ethan's Page (ethan.bard.quest)
-├── holly.html               # Holly's Portfolio (holly.bard.quest)
+├── holly.html               # Holly's Library Portfolio (holly.bard.quest)
 ├── 404.html                 # Custom 404 page
 ├── vercel.json              # Host-based subdomain rewrites, redirects & headers
-├── assets/                  # Geometric SVG favicon (add real photos under assets/holly/ — no AI images)
+├── assets/                  # bard.quest favicon & Holly's Ex Libris SVG crest (add real photos under assets/holly/ — no AI images)
 ├── data/
 │   ├── projects.js          # Single source of truth for Ethan's side quests
-│   └── holly-portfolio.js   # Single source of truth for Holly's portfolio collections
+│   └── holly-portfolio.js   # Single source of truth for Holly's catalog entries, CV & shelf
 ├── styles/
-│   └── main.css             # Vanilla CSS design system (light-dark() parchment/ink theme)
+│   ├── main.css             # Design system for bard.quest & ethan.bard.quest
+│   └── holly.css            # Dedicated Reading Room & Card Catalog design system for holly.bard.quest
 └── scripts/
-    └── app.js               # Theme toggle, accessible tabs, dynamic rendering & countdown
+    ├── app.js               # Theme toggle, accessible tabs & countdown for home/ethan
+    └── holly.js             # Card catalog tabs, ledger rendering, theme toggle & print dossier for holly.html
 ```
 
 ## Updating Content
@@ -30,9 +32,9 @@ bard-quest/
 ### Adding or editing a side project
 Edit [`data/projects.js`](data/projects.js) and add an entry to `SIDE_QUESTS` with `category: 'apps' | 'tabletop' | 'local'`. Pushing to `main` automatically deploys via Vercel.
 
-### Populating Holly's portfolio (`/holly`)
-1. Drop real photos into `assets/holly/` (e.g., `assets/holly/summer-storytime.jpg`).
-2. Edit [`data/holly-portfolio.js`](data/holly-portfolio.js) and set `image: '/assets/holly/summer-storytime.jpg'`, update the title, summary, highlights, and change `status` (e.g., `'2026'` or `'Featured'`).
+### Adding real photos to Holly's portfolio (`/holly`)
+1. Drop real event or book-display photos into `assets/holly/` (e.g., `assets/holly/legendcon-2026.jpg`).
+2. Edit [`data/holly-portfolio.js`](data/holly-portfolio.js) and set `image: '/assets/holly/legendcon-2026.jpg'` and `imageAlt` on any catalog entry. Entries without photos render cleanly as pure typographic library catalog slips.
 
 ## Local Preview
 

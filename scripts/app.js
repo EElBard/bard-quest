@@ -1,5 +1,4 @@
 import { SIDE_QUESTS, QUEST_TABS } from '../data/projects.js';
-import { HOLLY_CATEGORIES, HOLLY_SHOWCASE } from '../data/holly-portfolio.js';
 
 const STORAGE_KEY = 'color-scheme';
 
@@ -234,82 +233,7 @@ function renderSideQuests() {
   initTabs('#quests-tabs');
 }
 
-/* ── 5. Render Holly's Portfolio Collections (/holly) ──────────────────── */
-
-function getCollectionIcon(category) {
-  if (category === 'programs') {
-    return `<svg class="showcase-cover-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>`;
-  }
-  if (category === 'events') {
-    return `<svg class="showcase-cover-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 5.2L20 9l-4.1 3.9L17 19l-5-2.8L7 19l1.1-6.1L4 9l5.6-.8L12 3z"/></svg>`;
-  }
-  return `<svg class="showcase-cover-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c4.5-3 7-6.8 7-11a7 7 0 0 0-14 0c0 4.2 2.5 8 7 11Z"/><path d="M12 20V10"/><path d="M12 13l3-2.5"/><path d="M12 15l-3-2.5"/></svg>`;
-}
-
-function renderHollyCard(entry) {
-  const coverHtml = entry.image
-    ? `<div class="showcase-cover"><img src="${escapeHtml(entry.image)}" alt="${escapeHtml(entry.title)}" loading="lazy" /></div>`
-    : `<div class="showcase-cover">
-         ${getCollectionIcon(entry.category)}
-         <span class="showcase-cover-label">${escapeHtml(entry.folio)} · Photo Slot</span>
-       </div>`;
-
-  const highlightsHtml = entry.highlights
-    .map((h) => `<li>${escapeHtml(h)}</li>`)
-    .join('');
-
-  const linkHtml = entry.link
-    ? `<p style="margin-top:auto;padding-top:0.5rem;"><a class="inline-link" href="${escapeHtml(entry.link)}" target="_blank" rel="noopener noreferrer">View project details ↗</a></p>`
-    : '';
-
-  return `
-    <article class="showcase-card">
-      ${coverHtml}
-      <div class="showcase-body">
-        <div class="showcase-meta">
-          <span class="showcase-folio">${escapeHtml(entry.folio)}</span>
-          <span class="showcase-status">${escapeHtml(entry.status)}</span>
-        </div>
-        <h3>${escapeHtml(entry.title)}</h3>
-        <p class="showcase-audience">${escapeHtml(entry.audience)}</p>
-        <p class="showcase-summary">${escapeHtml(entry.summary)}</p>
-        <ul class="showcase-highlights">${highlightsHtml}</ul>
-        ${linkHtml}
-      </div>
-    </article>
-  `;
-}
-
-function renderHollyPortfolio() {
-  const container = document.getElementById('holly-tabs');
-  if (!container) return;
-
-  const getItems = (catId) => {
-    if (catId === 'all') return HOLLY_SHOWCASE;
-    return HOLLY_SHOWCASE.filter((item) => item.category === catId);
-  };
-
-  for (const cat of HOLLY_CATEGORIES) {
-    const items = getItems(cat.id);
-    const countEl = container.querySelector(`[data-count="${cat.id}"]`);
-    if (countEl) countEl.textContent = String(items.length);
-
-    const panel = document.getElementById(`holly-panel-${cat.id}`);
-    if (!panel) continue;
-
-    panel.innerHTML = `
-      <div class="tabpanel-inner">
-        <div class="showcase-grid">
-          ${items.map(renderHollyCard).join('')}
-        </div>
-      </div>
-    `;
-  }
-
-  initTabs('#holly-tabs');
-}
-
-/* ── 6. Spring Faire Wedding Countdown (March 25, 2027) ────────────────── */
+/* ── 5. Spring Faire Wedding Countdown (March 25, 2027) ────────────────── */
 
 function initWeddingCountdown() {
   const el = document.getElementById('wedding-countdown');
@@ -331,7 +255,7 @@ function initWeddingCountdown() {
   }
 }
 
-/* ── 7. Scroll-Driven Reveal Fallback (when view() is unsupported) ─────── */
+/* ── 6. Scroll-Driven Reveal Fallback (when view() is unsupported) ─────── */
 
 function initRevealFallback() {
   if (
@@ -362,18 +286,18 @@ function initRevealFallback() {
   });
 }
 
-/* ── 8. Local Preview Link Helper (localhost only) ─────────────────────── */
+/* ── 7. Local Preview Link Helper (localhost only) ─────────────────────── */
 
 function initLocalPreviewLinks() {
   if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') return;
 
   const map = {
-    'https://bard.quest': '/',
-    'https://bard.quest/': '/',
-    'https://ethan.bard.quest': '/ethan',
-    'https://ethan.bard.quest/': '/ethan',
-    'https://holly.bard.quest': '/holly',
-    'https://holly.bard.quest/': '/holly',
+    'https://bard.quest': '/home.html',
+    'https://bard.quest/': '/home.html',
+    'https://ethan.bard.quest': '/ethan.html',
+    'https://ethan.bard.quest/': '/ethan.html',
+    'https://holly.bard.quest': '/holly.html',
+    'https://holly.bard.quest/': '/holly.html',
   };
 
   document.querySelectorAll('a[href]').forEach((a) => {
@@ -390,6 +314,5 @@ initLocalPreviewLinks();
 initThemeToggle();
 initMobileNav();
 renderSideQuests();
-renderHollyPortfolio();
 initWeddingCountdown();
 initRevealFallback();
