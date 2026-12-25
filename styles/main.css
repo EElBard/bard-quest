@@ -991,6 +991,16 @@ a:hover {
   min-width: 0;
 }
 
+.tabpanels-stack > [role="tabpanel"][hidden] {
+  pointer-events: none;
+  align-self: start;
+}
+
+.tabpanels-stack > [role="tabpanel"]:not([hidden]) {
+  position: relative;
+  z-index: 1;
+}
+
 .tabpanel-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1027,6 +1037,7 @@ a:hover {
 /* Stretched primary link pattern from modern-web-guidance card guide */
 .quest-card:has(a.card-link) {
   position: relative;
+  cursor: pointer;
 }
 
 .quest-card a.card-link {
@@ -1038,6 +1049,7 @@ a:hover {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   border-radius: inherit;
 }
 
@@ -1059,7 +1071,7 @@ a:hover {
 .quest-card:has(a.card-link) a:not(.card-link),
 .quest-card:has(a.card-link) button {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .quest-card-header {
