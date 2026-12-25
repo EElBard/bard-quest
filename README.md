@@ -20,7 +20,8 @@ bard-quest/
 │   ├── projects.js          # Single source of truth for Ethan's side quests
 │   └── holly-portfolio.js   # Single source of truth for Holly's catalog entries, CV & shelf
 ├── styles/
-│   ├── main.css             # Design system for bard.quest & ethan.bard.quest
+│   ├── home.css             # Blended Archival + Storybook design system for bard.quest (home.html)
+│   ├── main.css             # Design system for ethan.bard.quest & 404.html
 │   └── holly.css            # Dedicated Reading Room & Card Catalog design system for holly.bard.quest
 └── scripts/
     ├── app.js               # Theme toggle, accessible tabs & countdown for home/ethan

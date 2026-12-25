@@ -19,11 +19,18 @@ function initThemeToggle() {
   };
 
   const syncThemeColor = (scheme) => {
+    const darkDefault =
+      document.querySelector('meta[name="theme-color"][media*="dark"]')?.dataset.themeDefault ||
+      '#11161f';
+    const lightDefault =
+      document.querySelector('meta[name="theme-color"][media*="light"]')?.dataset.themeDefault ||
+      '#f7f3ea';
+
     document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
       if (scheme === 'dark') {
-        m.content = '#11161f';
+        m.content = darkDefault;
       } else if (scheme === 'light') {
-        m.content = '#f7f3ea';
+        m.content = lightDefault;
       } else if (m.dataset.themeDefault) {
         m.content = m.dataset.themeDefault;
       }

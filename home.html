@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)" data-theme-default="#f7f3ea">
-  <meta name="theme-color" content="#11161f" media="(prefers-color-scheme: dark)" data-theme-default="#11161f">
+  <meta name="theme-color" content="#fbf7ee" media="(prefers-color-scheme: light)" data-theme-default="#fbf7ee">
+  <meta name="theme-color" content="#121725" media="(prefers-color-scheme: dark)" data-theme-default="#121725">
   <script>
     try {
       const saved = localStorage.getItem('color-scheme');
       if (saved === 'light' || saved === 'dark') {
         document.querySelector('meta[name="color-scheme"]').content = saved;
-        const themeColor = saved === 'dark' ? '#11161f' : '#f7f3ea';
+        const themeColor = saved === 'dark' ? '#121725' : '#fbf7ee';
         document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
           m.content = themeColor;
         });
@@ -31,8 +31,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/home.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -40,8 +40,11 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-mark" href="https://bard.quest" aria-label="bard.quest home">
-        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="30" height="30">
-        <span>bard.quest</span>
+        <img class="brand-crest" src="/assets/favicon.svg" alt="" width="38" height="38">
+        <span class="brand-copy">
+          <span class="brand-name">bard.quest</span>
+          <span class="brand-pill">Ethan &amp; Holly</span>
+        </span>
       </a>
 
       <div class="header-nav-group">
@@ -56,22 +59,22 @@
 
         <button class="theme-toggle" id="theme-toggle" type="button" title="Toggle color theme">
           <span class="theme-option--to-dark">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
             </svg>
-            <span class="sr-only">Switch to dark study theme</span>
+            <span class="sr-only">Switch to starry study dark theme</span>
           </span>
           <span class="theme-option--to-light">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"/>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
             </svg>
-            <span class="sr-only">Switch to light parchment theme</span>
+            <span class="sr-only">Switch to sunlit parchment light theme</span>
           </span>
         </button>
 
         <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
             <line x1="4" y1="7" x2="20" y2="7"/>
             <line x1="4" y1="12" x2="20" y2="12"/>
             <line x1="4" y1="17" x2="20" y2="17"/>
@@ -84,18 +87,23 @@
   <main id="main-content">
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-heading">
-      <div class="container">
-        <div class="hero-copy hero-copy--wide">
-          <span class="eyebrow">Las Vegas, Nevada · The Bard Household</span>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="folio-sticker folio-sticker--lilac">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l2.2 5.4L20 10.6l-4.4 3.8 1.3 5.6L12 17l-4.9 3 1.3-5.6L4 10.6l5.8-2.2z"/>
+            </svg>
+            <span>Las Vegas, Nevada · The Bard Household</span>
+          </span>
           <h1 class="hero-title" id="hero-heading">
-            Ethan &amp; Holly's <em>corner</em> of the internet.
+            Ethan &amp; Holly's <em class="hero-title-highlight">corner</em> of the internet.
           </h1>
           <p class="hero-lead">
             Welcome to <strong>bard.quest</strong> — a shared home for our family milestones, <strong>Holly's library portfolio</strong>, and the web projects Ethan tinkers on after hours. By day, Ethan works as a <strong>Product Manager</strong> and Holly is a <strong>Youth Services Librarian (MLIS)</strong>; on weekends, we're rolling dice across the Cosmere, lifting heavy, and planning a Spring Renaissance Faire wedding.
           </p>
           <div class="btn-row">
-            <a class="btn btn--primary" href="https://ethan.bard.quest">Ethan's Page (ethan.bard.quest) →</a>
-            <a class="btn btn--secondary" href="https://holly.bard.quest">Holly's Portfolio (holly.bard.quest) →</a>
+            <a class="btn btn--primary" href="https://ethan.bard.quest">Ethan's Page →</a>
+            <a class="btn btn--holly" href="https://holly.bard.quest">Holly's Portfolio →</a>
           </div>
 
           <div class="realm-strip">
@@ -110,6 +118,50 @@
             </ul>
           </div>
         </div>
+
+        <!-- Blended Dual-Crest Household Passport Card -->
+        <div class="passport-wrap">
+          <p class="doodle-note" aria-hidden="true">Two worlds, one home ↓</p>
+          <aside class="passport-card" aria-label="Bard household passport summary">
+            <div class="passport-head">
+              <div class="passport-crests" aria-hidden="true">
+                <img class="passport-crest" src="/assets/favicon.svg" alt="" width="38" height="38">
+                <img class="passport-crest passport-crest--holly" src="/assets/holly-favicon.svg" alt="" width="38" height="38">
+              </div>
+              <div class="passport-title-block">
+                <span class="passport-title">Household Almanac</span>
+                <span class="passport-sub">Las Vegas · Est. at the Library</span>
+              </div>
+              <span class="passport-badge">E + H</span>
+            </div>
+
+            <dl class="passport-rows">
+              <div class="passport-row">
+                <dt>Ethan</dt>
+                <dd><strong>Product Manager</strong> — Cosmere apps, CobaltLift, BlendRSS &amp; lighting roots</dd>
+              </div>
+              <div class="passport-row">
+                <dt>Holly</dt>
+                <dd><strong>Youth Services Librarian, MLIS</strong> — Storyroom escape rooms &amp; LegendCon</dd>
+              </div>
+              <div class="passport-row">
+                <dt>Origin</dt>
+                <dd>East Las Vegas Library — two talkers who never stopped yapping</dd>
+              </div>
+              <div class="passport-row">
+                <dt>Next Quest</dt>
+                <dd><strong>March 25, 2027</strong> · Spring Renaissance Faire Wedding</dd>
+              </div>
+            </dl>
+
+            <div class="passport-foot" aria-label="Jump to sections">
+              <a class="passport-jump" href="#party">The Party</a>
+              <a class="passport-jump" href="#quests">Side Quests</a>
+              <a class="passport-jump" href="#holly-wing">Library Wing</a>
+              <a class="passport-jump" href="#wedding">2027 Wedding</a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -117,7 +169,15 @@
     <section class="section section--tinted" id="party" aria-labelledby="party-heading">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Folio 01 · The Party of Two</span>
+          <span class="folio-sticker folio-sticker--butter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            <span>Folio 01 · The Party of Two</span>
+          </span>
           <h2 class="section-title" id="party-heading">Who lives here</h2>
           <p class="section-lead">
             One Product Manager who builds tabletop apps for fun, one Youth Services Librarian who turns public branches into joyful community hubs, and a shared love for fantasy worlds and good conversation.
@@ -127,8 +187,11 @@
         <div class="party-grid reveal">
           <!-- ETHAN -->
           <article class="member-card">
-            <header class="member-head">
-              <h3 class="member-name">Ethan El Bard</h3>
+            <header class="member-ribbon member-ribbon--ethan">
+              <div class="member-identity">
+                <img class="member-crest" src="/assets/favicon.svg" alt="" width="36" height="36">
+                <h3 class="member-name">Ethan El Bard</h3>
+              </div>
               <span class="member-role member-role--ethan">Product Manager</span>
             </header>
             <div class="member-body">
@@ -138,7 +201,7 @@
               <p>
                 Everything linked below is strictly a <strong>side quest</strong>: weekend apps for our Cosmere &amp; tabletop campaigns, an RPG-infused lifting tracker for my own gym sessions, a quiet RSS reader, and occasional sites for Las Vegas neighbors.
               </p>
-              <ul class="trait-list" aria-label="Ethan's interests">
+              <ul class="trait-list trait-list--ethan" aria-label="Ethan's interests">
                 <li>Product Strategy &amp; Craft</li>
                 <li>Cosmere &amp; Tabletop RPGs</li>
                 <li>Strength Training</li>
@@ -147,7 +210,7 @@
               </ul>
             </div>
             <footer class="member-footer">
-              <a class="btn btn--secondary" href="https://ethan.bard.quest">Open ethan.bard.quest →</a>
+              <a class="btn btn--primary" href="https://ethan.bard.quest">Open ethan.bard.quest →</a>
               <a class="inline-link" href="https://www.linkedin.com/in/ethan-bard-407a4b22b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
               <a class="inline-link" href="https://github.com/EElBard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </footer>
@@ -155,8 +218,11 @@
 
           <!-- HOLLY -->
           <article class="member-card">
-            <header class="member-head">
-              <h3 class="member-name">Holly Randel, MLIS</h3>
+            <header class="member-ribbon member-ribbon--holly">
+              <div class="member-identity">
+                <img class="member-crest" src="/assets/holly-favicon.svg" alt="" width="36" height="36">
+                <h3 class="member-name">Holly Randel, MLIS</h3>
+              </div>
               <span class="member-role member-role--holly">Youth Services Librarian</span>
             </header>
             <div class="member-body">
@@ -166,7 +232,7 @@
               <p>
                 Holly's dedicated library portfolio at <strong>holly.bard.quest</strong> houses her professional statement, branch history, and full card catalog of youth programs, escape rooms, and 2,000-guest community festivals.
               </p>
-              <ul class="trait-list" aria-label="Holly's focus areas">
+              <ul class="trait-list trait-list--holly" aria-label="Holly's focus areas">
                 <li>Youth Services &amp; MLIS</li>
                 <li>Original Escape Rooms</li>
                 <li>LegendCon Co-Founder</li>
@@ -175,7 +241,7 @@
               </ul>
             </div>
             <footer class="member-footer">
-              <a class="btn btn--secondary" href="https://holly.bard.quest">Open holly.bard.quest →</a>
+              <a class="btn btn--holly" href="https://holly.bard.quest">Open holly.bard.quest →</a>
             </footer>
           </article>
         </div>
@@ -183,12 +249,12 @@
         <!-- ORIGIN NOTE -->
         <aside class="origin-note reveal" aria-label="Our story">
           <div class="origin-note-copy">
-            <span class="eyebrow">How the quest began</span>
+            <span class="doodle-note">How the quest began ✦</span>
             <p>
               It started at the <strong>East Las Vegas Library</strong> — Ethan wandered over to meet the new Scheduling Specialist, neither of us could stop talking after clocking out, and we've been yapping ever since. Next chapter: our Spring Renaissance Faire wedding on <strong>March 25, 2027</strong>.
             </p>
           </div>
-          <a class="inline-link" href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Read our full story on bardwedding2027.com ↗</a>
+          <a class="btn btn--secondary" href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">Read our full story ↗</a>
         </aside>
       </div>
     </section>
@@ -197,7 +263,12 @@
     <section class="section" id="quests" aria-labelledby="quests-heading">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Folio 02 · After-Hours Builds</span>
+          <span class="folio-sticker folio-sticker--cobalt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span>Folio 02 · After-Hours Builds</span>
+          </span>
           <h2 class="section-title" id="quests-heading">Ethan's Side Quests</h2>
           <p class="section-lead">
             Product management pays the bills; building small, opinionated web apps keeps the curiosity sharp. Browse by realm here or share <a href="https://ethan.bard.quest">ethan.bard.quest</a> directly.
@@ -207,19 +278,19 @@
         <div class="tabs-shell reveal" id="quests-tabs">
           <div class="tablist-wrap">
             <div class="tablist" role="tablist" aria-label="Side quest categories">
-              <button class="tab-btn" type="button" role="tab" id="tab-featured" data-panel="panel-featured" aria-selected="true" tabindex="0">
+              <button class="tab-btn" type="button" role="tab" id="tab-featured" data-panel="panel-featured" data-tab-tone="featured" aria-selected="true" tabindex="0">
                 <span>Featured</span>
                 <span class="tab-count" data-count="featured">5</span>
               </button>
-              <button class="tab-btn" type="button" role="tab" id="tab-apps" data-panel="panel-apps" aria-selected="false" tabindex="-1">
+              <button class="tab-btn" type="button" role="tab" id="tab-apps" data-panel="panel-apps" data-tab-tone="apps" aria-selected="false" tabindex="-1">
                 <span>Personal Apps</span>
                 <span class="tab-count" data-count="apps">3</span>
               </button>
-              <button class="tab-btn" type="button" role="tab" id="tab-tabletop" data-panel="panel-tabletop" aria-selected="false" tabindex="-1">
+              <button class="tab-btn" type="button" role="tab" id="tab-tabletop" data-panel="panel-tabletop" data-tab-tone="tabletop" aria-selected="false" tabindex="-1">
                 <span>Tabletop &amp; Open Source</span>
                 <span class="tab-count" data-count="tabletop">5</span>
               </button>
-              <button class="tab-btn" type="button" role="tab" id="tab-local" data-panel="panel-local" aria-selected="false" tabindex="-1">
+              <button class="tab-btn" type="button" role="tab" id="tab-local" data-panel="panel-local" data-tab-tone="local" aria-selected="false" tabindex="-1">
                 <span>Vegas Local Builds</span>
                 <span class="tab-count" data-count="local">6</span>
               </button>
@@ -245,40 +316,85 @@
     <!-- HOLLY'S PORTFOLIO SPOTLIGHT -->
     <section class="section section--tinted" id="holly-wing" aria-labelledby="holly-wing-heading">
       <div class="container spotlight-grid">
-        <aside class="catalog-card reveal" aria-label="Holly Randel portfolio catalog card">
-          <div class="catalog-top">
-            <span>Catalog · holly.bard.quest</span>
-            <span>027.625 · RAN</span>
-          </div>
-          <ul class="catalog-lines">
-            <li>
-              <span class="catalog-key">Creator</span>
-              <span class="catalog-val">Holly Randel, MLIS</span>
-            </li>
-            <li>
-              <span class="catalog-key">Role</span>
-              <span class="catalog-val">Youth Services Librarian · Enterprise Library</span>
-            </li>
-            <li>
-              <span class="catalog-key">Education</span>
-              <span class="catalog-val--soft">Master of Library &amp; Information Science, University of Oklahoma</span>
-            </li>
-            <li>
-              <span class="catalog-key">Catalog</span>
-              <span class="catalog-val--soft">Storytimes &amp; Youth · Original Escape Rooms · Featured &amp; Signature Events</span>
-            </li>
-            <li>
-              <span class="catalog-key">Leadership</span>
-              <span class="catalog-val--soft">LegendCon Co-Founder &amp; Co-Chair · Trained Branch PIC · 10+ Teen Volunteers</span>
-            </li>
-          </ul>
-          <div class="catalog-punch" aria-hidden="true">
-            <span class="catalog-punch-hole"></span>
-          </div>
-        </aside>
+        <div class="library-card-wrap reveal">
+          <p class="doodle-note" aria-hidden="true">Peek inside holly.bard.quest ↓</p>
+          <aside class="library-card" aria-label="Holly Randel portfolio catalog card">
+            <div class="library-card-head">
+              <div class="card-head-title">
+                <span class="card-stamp-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H10a3 3 0 0 1 2 1 3 3 0 0 1 2-1h5.5A2.5 2.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5H14a3 3 0 0 0-2 1 3 3 0 0 0-2-1H3.5A1.5 1.5 0 0 1 2 18.5z"/>
+                    <path d="M12 4v16"/>
+                  </svg>
+                </span>
+                <span class="card-branch-label">
+                  <span class="card-branch-name">Enterprise Library</span>
+                  <span class="card-branch-sub">Official Librarian Card</span>
+                </span>
+              </div>
+              <span class="call-pill">027.625 · RAN</span>
+            </div>
+
+            <div class="library-card-body">
+              <p class="card-holder">Holly Randel, MLIS</p>
+              <dl class="card-details-list">
+                <div class="card-detail-row">
+                  <dt>Role</dt>
+                  <dd><strong>Youth Services Librarian</strong> · Enterprise Library</dd>
+                </div>
+                <div class="card-detail-row">
+                  <dt>Education</dt>
+                  <dd>Master of Library &amp; Information Science, University of Oklahoma</dd>
+                </div>
+                <div class="card-detail-row">
+                  <dt>Catalog</dt>
+                  <dd>Storytimes &amp; Youth · Original Escape Rooms · Featured &amp; Signature Events</dd>
+                </div>
+                <div class="card-detail-row">
+                  <dt>Leadership</dt>
+                  <dd>LegendCon Co-Founder &amp; Co-Chair · Trained Branch PIC · 10+ Teen Volunteers</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="library-card-foot">
+              <svg class="barcode-svg" viewBox="0 0 152 32" fill="currentColor" aria-hidden="true">
+                <rect x="0" y="0" width="4" height="32" rx="1"/>
+                <rect x="7" y="0" width="2" height="32"/>
+                <rect x="12" y="0" width="6" height="32" rx="1"/>
+                <rect x="21" y="0" width="2" height="32"/>
+                <rect x="27" y="0" width="4" height="32"/>
+                <rect x="34" y="0" width="3" height="32"/>
+                <rect x="40" y="0" width="7" height="32" rx="1"/>
+                <rect x="50" y="0" width="2" height="32"/>
+                <rect x="56" y="0" width="5" height="32"/>
+                <rect x="64" y="0" width="2" height="32"/>
+                <rect x="70" y="0" width="4" height="32"/>
+                <rect x="77" y="0" width="6" height="32" rx="1"/>
+                <rect x="86" y="0" width="2" height="32"/>
+                <rect x="92" y="0" width="3" height="32"/>
+                <rect x="99" y="0" width="7" height="32" rx="1"/>
+                <rect x="109" y="0" width="2" height="32"/>
+                <rect x="115" y="0" width="4" height="32"/>
+                <rect x="122" y="0" width="3" height="32"/>
+                <rect x="129" y="0" width="6" height="32" rx="1"/>
+                <rect x="139" y="0" width="2" height="32"/>
+                <rect x="145" y="0" width="5" height="32" rx="1"/>
+              </svg>
+              <span class="card-foot-id">LVCCLD · HOLLY.BARD.QUEST</span>
+            </div>
+          </aside>
+        </div>
 
         <div class="spotlight-copy reveal">
-          <span class="eyebrow">Folio 03 · Featured Portfolio</span>
+          <span class="folio-sticker folio-sticker--mint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v14.5"/>
+              <path d="M11 19.5V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v12.5"/>
+              <path d="M2 19.5h20"/>
+            </svg>
+            <span>Folio 03 · Featured Portfolio</span>
+          </span>
           <h2 class="section-title" id="holly-wing-heading">Holly Randel's Library Portfolio</h2>
           <p class="section-lead">
             Hosted in its own playful storybook library design at <strong>holly.bard.quest</strong> — showcasing Holly's work as a Youth Services Librarian at Enterprise Library, from evening storytimes and original Storyroom escape rooms to LegendCon and 2,000-guest cultural celebrations.
@@ -290,7 +406,7 @@
             </li>
             <li>
               <span class="folio-num">02</span>
-              <span><strong>LegendCon &amp; Signature Civic Events</strong> — Co-founding LVCCLD's tabletop RPG convention alongside 2,000-guest Día de Muertos and Fall-O-Ween festivals.</span>
+              <span><strong>LegendCon &amp; Signature Civic Events</strong> — Co-founding LVCCLD's tabletop RPG convention alongside 2,000-guest <span lang="es">Día de Muertos</span> and Fall-O-Ween festivals.</span>
             </li>
             <li>
               <span class="folio-num">03</span>
@@ -298,7 +414,7 @@
             </li>
           </ul>
           <div class="btn-row">
-            <a class="btn btn--primary" href="https://holly.bard.quest">Visit holly.bard.quest →</a>
+            <a class="btn btn--holly" href="https://holly.bard.quest">Visit holly.bard.quest →</a>
           </div>
         </div>
       </div>
@@ -311,20 +427,24 @@
           <div class="milestone-inner">
             <div class="milestone-monogram" aria-hidden="true">E ✦ H</div>
             <div class="milestone-copy">
-              <span class="eyebrow">Folio 04 · Family Milestone</span>
+              <span class="folio-sticker folio-sticker--coral">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20.5s-7-4.4-7-9.8A4.2 4.2 0 0 1 12 7.5a4.2 4.2 0 0 1 7 3.2c0 5.4-7 9.8-7 9.8z"/>
+                </svg>
+                <span>Folio 04 · Family Milestone</span>
+              </span>
               <h2 class="milestone-title" id="wedding-heading">Ethan &amp; Holly — A Spring Faire Wedding</h2>
               <p class="section-lead">
                 We're tying the knot with a whimsical, Renaissance-inspired Spring Faire celebration in Las Vegas — costumes warmly encouraged, merriment guaranteed.
               </p>
               <div class="milestone-meta">
                 <span>March 25, 2027</span>
-                <span>·</span>
                 <span>4:30 PM</span>
-                <span>·</span>
                 <span>Las Vegas, Nevada</span>
               </div>
             </div>
             <div class="milestone-actions">
+              <span class="postcard-stamp" aria-hidden="true">SPRING<br>FAIRE<br>LAS VEGAS<br>2027</span>
               <span class="countdown-chip" id="wedding-countdown">Spring 2027 · Las Vegas</span>
               <a class="btn btn--primary" href="https://bardwedding2027.com" target="_blank" rel="noopener noreferrer">
                 Visit Wedding Site ↗
@@ -341,8 +461,11 @@
       <div class="footer-grid">
         <div class="footer-colophon">
           <a class="brand-mark" href="https://bard.quest">
-            <img class="brand-crest" src="/assets/favicon.svg" alt="" width="28" height="28">
-            <span>bard.quest</span>
+            <img class="brand-crest" src="/assets/favicon.svg" alt="" width="34" height="34">
+            <span class="brand-copy">
+              <span class="brand-name">bard.quest</span>
+              <span class="brand-pill">Ethan &amp; Holly</span>
+            </span>
           </a>
           <p>
             The personal &amp; family homepage of Ethan El Bard and Holly Randel in Las Vegas, Nevada. Day job: Product Management &amp; Youth Services Librarianship. Everything built here is for joy, curiosity, and the table.
@@ -373,7 +496,7 @@
 
       <div class="footer-bottom">
         <span>© The Bard Household · Las Vegas, NV</span>
-        <span>Journey before destination.</span>
+        <span>Journey before destination · Set in Fraunces, Fredoka, Nunito &amp; JetBrains Mono</span>
       </div>
     </div>
   </footer>
