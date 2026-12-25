@@ -18,8 +18,21 @@ function initThemeToggle() {
     }
   };
 
+  const syncThemeColor = (scheme) => {
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+      if (scheme === 'dark') {
+        m.content = '#11161f';
+      } else if (scheme === 'light') {
+        m.content = '#f7f3ea';
+      } else if (m.dataset.themeDefault) {
+        m.content = m.dataset.themeDefault;
+      }
+    });
+  };
+
   const applyMeta = (scheme) => {
     meta.content = scheme ?? 'light dark';
+    syncThemeColor(scheme);
   };
 
   toggleBtn.addEventListener('click', () => {

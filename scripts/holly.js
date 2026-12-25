@@ -23,8 +23,21 @@ function initThemeToggle() {
     }
   };
 
+  const syncThemeColor = (scheme) => {
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+      if (scheme === 'dark') {
+        m.content = '#14192b';
+      } else if (scheme === 'light') {
+        m.content = '#fffaf0';
+      } else if (m.dataset.themeDefault) {
+        m.content = m.dataset.themeDefault;
+      }
+    });
+  };
+
   const applyMeta = (scheme) => {
     meta.content = scheme ?? 'light dark';
+    syncThemeColor(scheme);
   };
 
   toggleBtn.addEventListener('click', () => {

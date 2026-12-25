@@ -4,11 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fffaf0" media="(prefers-color-scheme: light)" data-theme-default="#fffaf0">
+  <meta name="theme-color" content="#14192b" media="(prefers-color-scheme: dark)" data-theme-default="#14192b">
   <script>
     try {
       const saved = localStorage.getItem('color-scheme');
       if (saved === 'light' || saved === 'dark') {
         document.querySelector('meta[name="color-scheme"]').content = saved;
+        const themeColor = saved === 'dark' ? '#14192b' : '#fffaf0';
+        document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+          m.content = themeColor;
+        });
       }
     } catch {}
   </script>

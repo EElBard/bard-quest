@@ -93,6 +93,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 1.5rem);
   -webkit-text-size-adjust: 100%;
+  background-color: #f7f3ea;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -106,7 +107,7 @@ body {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  background-color: var(--bg);
+  background-color: #f7f3ea;
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 1rem;
@@ -114,6 +115,23 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   position: relative;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not(:has(> head > meta[name="color-scheme"][content="light"])),
+  html:not(:has(> head > meta[name="color-scheme"][content="light"])) body {
+    background-color: #11161f;
+  }
+}
+
+html:has(> head > meta[name="color-scheme"][content="dark"]),
+html:has(> head > meta[name="color-scheme"][content="dark"]) body {
+  background-color: #11161f;
+}
+
+html:has(> head > meta[name="color-scheme"][content="light"]),
+html:has(> head > meta[name="color-scheme"][content="light"]) body {
+  background-color: #f7f3ea;
 }
 
 /* Tactile rag-paper grain overlay (no grid lines, pure subtle material depth) */

@@ -305,6 +305,7 @@
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--header-h) + 1.5rem);
     -webkit-text-size-adjust: 100%;
+    background-color: #fffaf0;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -317,8 +318,8 @@
     min-block-size: 100svh;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bot) 100%);
-    background-color: var(--bg-top);
+    background-color: #fffaf0;
+    background-image: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bot) 100%);
     color: var(--ink-body);
     font-family: var(--font-body);
     font-size: 1.04rem;
@@ -328,6 +329,23 @@
     overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     position: relative;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    html:not(:has(> head > meta[name="color-scheme"][content="light"])),
+    html:not(:has(> head > meta[name="color-scheme"][content="light"])) body {
+      background-color: #14192b;
+    }
+  }
+
+  html:has(> head > meta[name="color-scheme"][content="dark"]),
+  html:has(> head > meta[name="color-scheme"][content="dark"]) body {
+    background-color: #14192b;
+  }
+
+  html:has(> head > meta[name="color-scheme"][content="light"]),
+  html:has(> head > meta[name="color-scheme"][content="light"]) body {
+    background-color: #fffaf0;
   }
 
   main {
